@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1120">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>PulseDesk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1120;color:#eef5ff;font:16px/1.5 system-ui}main{max-width:660px;margin:auto;padding:32px 18px}header{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:800}img{border-radius:12px}section{background:#151f33;padding:22px;border:1px solid #283550;border-radius:20px;margin:18px 0}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(24px,5vw,36px)}h2{font-size:20px}p,small{color:#b4c4df}strong{color:#62ebc6}a,button{display:block;text-decoration:none;width:100%;padding:14px;border:0;border-radius:12px;font:inherit;font-weight:700;background:#62ebc6;color:#091520;text-align:center;margin:10px 0;cursor:pointer}a+a{background:#d6e3ff}canvas{width:100%;height:100px}button:disabled{opacity:.65}output{font-weight:700;display:block;margin:10px 0}@media(display-mode:standalone){#install{display:none}}
+</style>
+<main>
+<header><img src="icon.png" width="46" height="46" alt="">PulseDesk</header>
+<section id="install"><strong>iPhone • Web uygulaması</strong><h1>Ana ekrana ekle</h1><p>Bu sayfayı Safari’de aç. Paylaş menüsünden <b>Ana Ekrana Ekle</b> seçeneğine dokun. Varsa <b>Web Uygulaması Olarak Aç</b> seçeneğini etkinleştirip Ekle’ye dokun.</p><small id="offline"></small></section>
+<section><h2>Ekran akıcılığı</h2><p>10 saniyede bu sayfanın animasyon hızını ölçer. Oyun içi FPS’yi ölçmez.</p>
+<canvas width="600" height="160"></canvas>
+<output aria-live="polite" id="result">Teste hazır</output>
+<button id="start">Testi başlat</button><small id="past"></small></section>
+<section><h2>Uygulamayı indir</h2>
+<a href="https://github.com/duygusalbilal-cyber/GAME-PERFORMANCE-YUKSELTICI/releases/download/v1.0.0/PulseDesk.exe">Windows x64 · EXE ↓</a>
+<a href="https://github.com/duygusalbilal-cyber/GAME-PERFORMANCE-YUKSELTICI/releases/download/v1.0.0/app-release.apk">Android · APK ↓</a>
+<small>Android paketi test anahtarıyla imzalandı. Windows dosyası imzasızdır.</small></section>
+</main><script src="app.js"></script></html>
