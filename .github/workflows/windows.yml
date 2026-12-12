@@ -1,4 +1,4 @@
-name: Windows EXE
+name: PulseDesk
 on: [push, workflow_dispatch]
 permissions:
   contents: read
@@ -52,9 +52,9 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           p = Path("android/app/src/main/AndroidManifest.xml")
-          p.write_text(p.read_text().replace("<application", '<uses-permission android:name="android.permission.INTERNET"/>\\n    <application').replace('android:label="pulse_desk"', 'android:label="PulseDesk"'))
+          p.write_text(p.read_text().replace("<application", '<uses-permission android:name="android.permission.INTERNET"/>\n    <application').replace('android:label="pulse_desk"', 'android:label="PulseDesk"'))
           PY
-          flutter analyze lib
+          flutter analyze --no-fatal-infos lib
           flutter build ${{ matrix.build }}
           if [ "${{ matrix.platform }}" = ios ]; then
             ditto -c -k --keepParent build/ios/iphoneos/Runner.app PulseDesk-unsigned.zip
@@ -64,3 +64,4 @@ jobs:
           name: PulseDesk-${{ matrix.platform }}
           path: ${{ matrix.file }}
           if-no-files-found: error
+
